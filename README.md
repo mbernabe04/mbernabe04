@@ -1,5 +1,11 @@
-## Hi there 👋
+## Hi 👋, I'm Matt Bernabe an aspiring Front-End engineer & current student at TripleTen!
 
+
+- 🔭 I’m currently working on a podcast website for some friends of mine!
+- 🌱 I’m currently learning how to master Javascript 
+- 🤔 I’m looking for help with my current project 
+- 📫 How to reach me: m.bernabe2604@gmail.com 
+- ⚡ Fun fact: I love skateboarding and health/wellness!
 <!--
 **mbernabe04/mbernabe04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
